@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="Banner.png" height="100%" width="100%" alt="Snehal Kute GitHub Banner"/>
-# Hi 👋, I'm Snehal Kute
+ Hi 👋, I'm Snehal Kute
 
 ### 🚀 Aspiring DevOps & Cloud Engineer
 </div>
