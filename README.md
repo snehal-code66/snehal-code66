@@ -1,7 +1,10 @@
+<div align="center">
 
+<img src=""C:\Users\acer\Downloads\Banner.png" width="100%" alt="Snehal Kute GitHub Banner"/>
 # Hi 👋, I'm Snehal Kute
 
 ### 🚀 Aspiring DevOps & Cloud Engineer
+</div>
 
 I'm passionate about **DevOps, Cloud Computing, Automation, and Infrastructure as Code**.
 Currently building my skills through hands-on projects and internships.
