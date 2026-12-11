@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./github-profile-banner.png" alt="Snehal Kute - DevOps & Cloud Engineer">
+  <img src="https://github.com/user-attachments/assets/4fa805b6-d8bb-455f-86da-f9cfb0b58a1b.png" width="1400" height="350" alt="github_image"  alt="Snehal Kute - DevOps & Cloud Engineer">
 </div>
 
 
