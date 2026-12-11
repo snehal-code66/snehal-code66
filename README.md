@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=""C:\Users\acer\Downloads\Banner.png" width="100%" alt="Snehal Kute GitHub Banner"/>
+<img src="Banner.png" width="100%" alt="Snehal Kute GitHub Banner"/>
 # Hi 👋, I'm Snehal Kute
 
 ### 🚀 Aspiring DevOps & Cloud Engineer
